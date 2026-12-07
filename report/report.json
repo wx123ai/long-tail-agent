@@ -1,0 +1,368 @@
+{
+  "candidates": [
+    {
+      "change_24h_pct": -1.968,
+      "change_7d_pct": null,
+      "dex": "meteora",
+      "fdv_usd": 749693070.881988,
+      "flags": [],
+      "liquidity_usd": 3296409.9915,
+      "market_cap_usd": 227808059.938613,
+      "mint": "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN",
+      "name": "TRUMP / USDC",
+      "pool_address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "pool_created_at": "2025-01-18T06:53:58Z",
+      "price_usd": 0.7496940552939201,
+      "rank": 1,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 14.42,
+          "liquidity": 25.0,
+          "momentum": 12.01,
+          "volatility": 7.5,
+          "volume_ratio": 20.0
+        },
+        "total": 78.93
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "TRUMP",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 1633293.89013803
+    },
+    {
+      "change_24h_pct": 11.301,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 2200890.44015076,
+      "flags": [],
+      "liquidity_usd": 132939.8863,
+      "market_cap_usd": 2200890.44042538,
+      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+      "name": "Pois / SOL",
+      "pool_address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "pool_created_at": "2025-09-25T05:26:21Z",
+      "price_usd": 0.002221585539276464,
+      "rank": 2,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 15.0,
+          "liquidity": 14.05,
+          "momentum": 15.33,
+          "volatility": 7.5,
+          "volume_ratio": 11.49
+        },
+        "total": 63.37
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "Pois",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 831688.976463076
+    },
+    {
+      "change_24h_pct": -29.191,
+      "change_7d_pct": null,
+      "dex": "raydium",
+      "fdv_usd": 2507042.94304459,
+      "flags": [],
+      "liquidity_usd": 159865.0147,
+      "market_cap_usd": 2507042.94304459,
+      "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+      "name": "QST / SOL",
+      "pool_address": "CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ",
+      "pool_created_at": "2025-02-24T19:06:37Z",
+      "price_usd": 0.002507155828868121,
+      "rank": 3,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 15.0,
+          "liquidity": 15.05,
+          "momentum": 5.2,
+          "volatility": 7.5,
+          "volume_ratio": 20.0
+        },
+        "total": 62.75
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/CN5L4sc6NJEHYGcLX2Rdz9qk4FgTdphJVLWgjNGGovYQ",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "QST",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 254078.05801399
+    },
+    {
+      "change_24h_pct": -12.831,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 718397.133973593,
+      "flags": [],
+      "liquidity_usd": 96208.2444,
+      "market_cap_usd": 718397.133973593,
+      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "name": "QI / SOL",
+      "pool_address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "pool_created_at": "2026-10-09T04:48:07Z",
+      "price_usd": 0.000747039513601361,
+      "rank": 4,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 15.0,
+          "liquidity": 12.29,
+          "momentum": 9.29,
+          "volatility": 7.5,
+          "volume_ratio": 15.76
+        },
+        "total": 59.84
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "QI",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 396502.681946989
+    },
+    {
+      "change_24h_pct": -14.747,
+      "change_7d_pct": null,
+      "dex": "raydium",
+      "fdv_usd": 7657901.81518627,
+      "flags": [],
+      "liquidity_usd": 945139.1604,
+      "market_cap_usd": 7657901.81518627,
+      "mint": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+      "name": "AVA / SOL",
+      "pool_address": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+      "pool_created_at": "2024-11-13T19:03:45Z",
+      "price_usd": 0.00769777857261543,
+      "rank": 5,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 15.0,
+          "liquidity": 24.69,
+          "momentum": 8.81,
+          "volatility": 7.5,
+          "volume_ratio": 2.65
+        },
+        "total": 58.65
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "AVA",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 10089314.2205125
+    },
+    {
+      "change_24h_pct": -12.424,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 121308.838518036,
+      "flags": [],
+      "liquidity_usd": 33434.3172,
+      "market_cap_usd": 121308.838518036,
+      "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+      "name": "JIMMY / SOL",
+      "pool_address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "pool_created_at": "2026-11-23T21:11:11Z",
+      "price_usd": 0.00012929704782820554,
+      "rank": 6,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 15.0,
+          "liquidity": 6.55,
+          "momentum": 9.39,
+          "volatility": 7.5,
+          "volume_ratio": 19.09
+        },
+        "total": 57.53
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "JIMMY",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 82004.2725623858
+    },
+    {
+      "change_24h_pct": 485.588,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 3846902.00285427,
+      "flags": [
+        "NEW_POOL (15.8h old < 24h)"
+      ],
+      "liquidity_usd": 136521.8007,
+      "market_cap_usd": null,
+      "mint": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+      "name": "LAURA / SOL",
+      "pool_address": "bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+      "pool_created_at": "2026-12-07T00:45:46Z",
+      "price_usd": 0.0039021163345333057,
+      "rank": 7,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 7.5,
+          "liquidity": 14.19,
+          "momentum": 25.0,
+          "volatility": 7.5,
+          "volume_ratio": 0.0
+        },
+        "total": 54.19
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/bFFhKc4dHsiBBzgC4NkGWoWvmTQBJkq2NXTFS73PAHN",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "LAURA",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 3092915.38471347
+    },
+    {
+      "change_24h_pct": 476.197,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 252270.880575123,
+      "flags": [
+        "NEW_POOL (15.5h old < 24h)"
+      ],
+      "liquidity_usd": 47240.6093,
+      "market_cap_usd": null,
+      "mint": "CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH",
+      "name": "BITCOINER / WBTC",
+      "pool_address": "GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+      "pool_created_at": "2026-12-07T01:03:45Z",
+      "price_usd": 0.00025179997141516216,
+      "rank": 8,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 7.5,
+          "liquidity": 8.43,
+          "momentum": 25.0,
+          "volatility": 7.5,
+          "volume_ratio": 0.0
+        },
+        "total": 48.43
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/GjEKrkpqLEyWAH8spViksbdXsQBJA3tBsihwih4MEbNn",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "BITCOINER",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 4106175.97074982
+    },
+    {
+      "change_24h_pct": -14.019,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 408576.288835338,
+      "flags": [
+        "HIGH_VOLATILITY (140.8% > 80%)"
+      ],
+      "liquidity_usd": 60449.751,
+      "market_cap_usd": 431729.6569,
+      "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
+      "name": "Blip / WBTC",
+      "pool_address": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "pool_created_at": "2026-12-06T12:26:44Z",
+      "price_usd": 0.0004303635746548538,
+      "rank": 9,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 14.2,
+          "liquidity": 9.77,
+          "momentum": 9.0,
+          "volatility": 0.0,
+          "volume_ratio": 0.0
+        },
+        "total": 32.97
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools",
+        "volatility_ohlcv": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c/ohlcv/hour?aggregate=1&limit=24"
+      },
+      "symbol": "Blip",
+      "volatility_24h_pct": 140.85,
+      "volume_24h_usd": 1880848.42924512
+    },
+    {
+      "change_24h_pct": -34.98,
+      "change_7d_pct": null,
+      "dex": "pumpswap",
+      "fdv_usd": 68489.3886068074,
+      "flags": [
+        "NEW_POOL (23.8h old < 24h)"
+      ],
+      "liquidity_usd": 16591.2207,
+      "market_cap_usd": null,
+      "mint": "6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump",
+      "name": "QBTC / SOL",
+      "pool_address": "8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+      "pool_created_at": "2026-12-06T16:47:42Z",
+      "price_usd": 6.964647985493656e-05,
+      "rank": 10,
+      "score": {
+        "breakdown": {
+          "fdv_sanity": 7.5,
+          "liquidity": 2.75,
+          "momentum": 3.76,
+          "volatility": 7.5,
+          "volume_ratio": 0.0
+        },
+        "total": 21.51
+      },
+      "sources": {
+        "pool": "https://api.geckoterminal.com/api/v2/networks/solana/pools/8XCYgR5xjribxgmvmLeGD6xtKXwLHfVE9A9bYcJSQUHa",
+        "price_liquidity_volume": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools"
+      },
+      "symbol": "QBTC",
+      "volatility_24h_pct": null,
+      "volume_24h_usd": 418595.68654715
+    }
+  ],
+  "candidates_found": 10,
+  "candidates_shown": 10,
+  "fallback_to_fixtures": false,
+  "generated_at_utc": "2026-12-07T16:34:31+00:00",
+  "method": {
+    "risk_thresholds": {
+      "liquidity_min_usd": 10000,
+      "long_tail_mcap_max_usd": 50000000,
+      "pool_min_age_hours": 24,
+      "volatility_max_pct": 80.0,
+      "volume_liquidity_min": 0.05
+    },
+    "score_components": "momentum/25 + liquidity/25 + volume_ratio/20 + volatility/15 + fdv_sanity/15 = 100"
+  },
+  "mode": "demo",
+  "project": "LongTail Scout",
+  "provenance": [
+    {
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools",
+      "fetched_at": "2026-12-07T16:34:31+00:00",
+      "source": "fixture:geckoterminal_trending_pools.json"
+    },
+    {
+      "endpoint": "https://api.coingecko.com/api/v3/search/trending",
+      "fetched_at": "2026-12-07T16:34:31+00:00",
+      "source": "fixture:coingecko_trending.json"
+    },
+    {
+      "endpoint": "https://api.geckoterminal.com/api/v2/networks/solana/pools/2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c/ohlcv/hour?aggregate=1&limit=24",
+      "fetched_at": "2026-12-07T16:34:31+00:00",
+      "source": "fixture:geckoterminal_pool_blip_ohlcv_24h.json"
+    }
+  ],
+  "query": "trending",
+  "version": "1.0.0"
+}
